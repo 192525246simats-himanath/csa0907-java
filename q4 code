@@ -1,0 +1,101 @@
+class Patient {
+    String name;
+    int age;
+
+    // Default constructor
+    Patient() {
+        this("Unknown", 0);
+    }
+
+    // Parameterized constructor
+    Patient(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    void displayPatient() {
+        System.out.println("Patient Name: " + name);
+        System.out.println("Patient Age: " + age);
+    }
+}
+
+class Doctor {
+    String name;
+    String specialization;
+    double fee;
+
+    Doctor(String name, String specialization, double fee) {
+        this.name = name;
+        this.specialization = specialization;
+        this.fee = fee;
+    }
+
+    void displayDoctor() {
+        System.out.println("Doctor Name: " + name);
+        System.out.println("Specialization: " + specialization);
+        System.out.println("Consultation Fee: " + fee);
+    }
+}
+
+class Appointment {
+    Patient patient;
+    Doctor doctor;
+    String time;
+
+    Appointment(Patient patient, Doctor doctor, String time) {
+        this.patient = patient;
+        this.doctor = doctor;
+        this.time = time;
+    }
+
+    void displayAppointment() {
+        System.out.println("Appointment Time: " + time);
+    }
+}
+
+class Bill {
+    double amount;
+
+    Bill(double amount) {
+        this.amount = amount;
+    }
+
+    Bill(Doctor doctor) {
+        this(doctor.fee);
+    }
+
+    void displayBill() {
+        System.out.println("Total Bill: " + amount);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Patient p1 = new Patient("Arun", 25);
+
+        Doctor d1 = new Doctor(
+            "Dr. Ravi", "General Medicine", 300
+        );
+
+        Appointment a1 = new Appointment(
+            p1, d1, "10:00 AM"
+        );
+
+        Bill b1 = new Bill(d1);
+
+        System.out.println("COMMUNITY HEALTH CENTRE");
+
+        System.out.println("\nPatient Details:");
+        p1.displayPatient();
+
+        System.out.println("\nDoctor Details:");
+        d1.displayDoctor();
+
+        System.out.println("\nAppointment Details:");
+        a1.displayAppointment();
+
+        System.out.println("\nBill Details:");
+        b1.displayBill();
+    }
+}
