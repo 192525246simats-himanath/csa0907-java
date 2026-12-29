@@ -1,0 +1,31 @@
+public class Main {
+    public static void main(String[] args) {
+
+        System.out.println("COMMUNITY HEALTH CENTRE SYSTEM");
+
+        System.out.println("\nInputs:");
+        System.out.println("1. Patient details");
+        System.out.println("2. Doctor details");
+        System.out.println("3. Appointment date and time");
+        System.out.println("4. Payment details");
+
+        System.out.println("\nCandidate Classes:");
+        System.out.println("1. Patient - Stores patient details");
+        System.out.println("2. Doctor - Stores doctor details");
+        System.out.println("3. Appointment - Manages appointments");
+        System.out.println("4. TimeSlot - Manages available slots");
+        System.out.println("5. Bill - Calculates payment");
+        System.out.println("6. WaitingQueueManager - Manages waiting queue");
+
+        System.out.println("\nOutputs:");
+        System.out.println("1. Patient token number");
+        System.out.println("2. Appointment confirmation");
+        System.out.println("3. Generated bill");
+        System.out.println("4. Daily summary");
+
+        System.out.println("\nBusiness Rules:");
+        System.out.println("1. Every patient gets a unique token.");
+        System.out.println("2. One slot can be booked by one patient.");
+        System.out.println("3. Emergency patients get highest priority.");
+    }
+}
